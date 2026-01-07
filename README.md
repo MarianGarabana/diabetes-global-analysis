@@ -17,7 +17,7 @@ The analysis explores global trends in diabetes prevalence, age-related patterns
 
 ## Files
 - `DiabetesEDA.ipynb`: main analysis notebook
-- `data/`: raw dataset
+- https://ncdrisc.org/data-downloads-diabetes.html : raw dataset
 
 ## Notes
 This project focuses on exploratory data analysis and descriptive trends rather than causal inference.
